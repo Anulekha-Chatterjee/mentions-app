@@ -1,0 +1,25 @@
+.mentionEditor {
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+.mentionEditorHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mentionEditorHeaderTitle {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+}
